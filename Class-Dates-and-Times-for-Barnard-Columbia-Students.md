@@ -34,6 +34,10 @@ Barnard/Columbia begins the Spring Semester 1 week before NYU, so Week 0 will be
    * Wednesday Mar 13 1:10 - 2:25PM Movement Lab at the Milstein Center, Barnard College
    * Friday Mar 15 3:20 - 5:20PM @NYU
 
+***
+### Spring Break!
+***
+
 ### Week 8 
    * Wednesday Mar 27 1:10 - 2:25PM Movement Lab at the Milstein Center, Barnard College
    * Friday Mar 29 3:20 - 5:20PM @NYU
