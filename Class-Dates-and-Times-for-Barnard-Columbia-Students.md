@@ -1,6 +1,6 @@
 Barnard/Columbia and NYU students will meet once a week for either 2 or 3-hours on **Fridays from 3:20-5:20/6:15PM @NYU**. 
-   * Friday class for **Weeks 1 and 12** will be **3-hours**. 
-   * Friday class for **Weeks 2-11** will be **2-hours**. 
+   * Friday class for **Weeks 1 and 12** will be **3-hours** from **3:20-6:15PM**. 
+   * Friday class for **Weeks 2-11** will be **2-hours** from **3:20-5:20PM**. 
 
 During **Weeks 2-11**, Barnard/Columbia students will also meet in the **Movement Lab at the Milstein Center at Barnard College** on **Wednesdays from 1:10 - 2:15PM**.
 
