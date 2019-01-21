@@ -8,7 +8,7 @@ Barnard/Columbia begins the Spring Semester 1 week before NYU, so **Week 0** wil
 
 ### Week 0 
    * Wednesday Jan 23 1:10 - 2:40PM Movement Lab at the Milstein Center, Barnard College
-   * Friday Jan 23 1:10 - 2:40PM Movement Lab at the Milstein Center, Barnard College
+   * Friday Jan 25 1:10 - 2:40PM Movement Lab at the Milstein Center, Barnard College
 
 ### Week 1 
    * Wednesday Jan 30 NO CLASS
