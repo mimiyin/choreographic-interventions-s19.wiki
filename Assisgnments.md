@@ -2,4 +2,4 @@
    * [Oscillating Anxiety](https://editor.p5js.org/JordanRickman/sketches/5gfWy72Vr) by Joe, Jordan
    * [Landscape: 山水](https://editor.p5js.org/js6450/present/7EtwqLB_T) by Jingyi, Jiwon
    * [Squiggles](https://editor.p5js.org/move.mimi/sketches/ByBuJtIEz) by Ning, Kennedy, Amanda
-   * [Traf]: https://editor.p5js.org/CecleyHill/sketches/J0fmQU5u4 by Adam & Cecley
+   * [Traf]: (https://editor.p5js.org/CecleyHill/sketches/J0fmQU5u4) by Adam & Cecley
