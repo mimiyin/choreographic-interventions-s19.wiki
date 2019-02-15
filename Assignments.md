@@ -6,5 +6,5 @@
    * [prdx](https://editor.p5js.org/arc2211/sketches/dNdP9Ps7E1) by Allie and Sanjana 
    * [1 control](https://editor.p5js.org/hannahtardie/full/c3p622yMz) by Hannah and Yves
 
-## Week 2: Circular Pathways
+## Week 3: Circular Pathways
    * [Sketch](), Names
