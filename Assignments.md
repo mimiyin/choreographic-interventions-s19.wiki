@@ -1,3 +1,6 @@
+## Week 3: Circular Pathways
+   * [Sketch](), Names
+
 ## Week 2: Random Pathways
    * [Oscillating Anxiety](https://editor.p5js.org/JordanRickman/embed/5gfWy72Vr) by Joe, Jordan
    * [Landscape: 山水](https://editor.p5js.org/js6450/embed/7EtwqLB_T) by Jingyi, Jiwon
@@ -7,5 +10,3 @@
    * [1 control](https://editor.p5js.org/hannahtardie/embed/c3p622yMz) by Hannah and Yves
    * [Lightening](https://editor.p5js.org/ml6458@nyu.edu/embed/eudmKlTkm) by Yuguang and Mingna
    * [Blackhole](https://editor.p5js.org/nt1475@nyu.edu/embed/jcnZgMG7C) by Louise and Nun
-## Week 3: Circular Pathways
-   * [Sketch](), Names
