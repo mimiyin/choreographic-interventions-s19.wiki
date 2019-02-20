@@ -1,8 +1,9 @@
 ## Week 3: Circular Pathways
-   * [Sketch](), Names
    * [Shifting breath](https://editor.p5js.org/louiselessel/embed/AHsv0lsc1), by Joe and Louise
    * [Pond with trees](https://editor.p5js.org/nt1475@nyu.edu/embed/uXU5ngL0s), by Hannah and Nun
    * [Caspian](https://editor.p5js.org/racello/sketches/bX_kIw40F) by Ning and Morgan
+   * [Nightmare](https://editor.p5js.org/js6450/present/N5mjq_Uz7) by Jordan and Jiwon
+
 
 ## Week 2: Random Pathways
    * [Oscillating Anxiety](https://editor.p5js.org/JordanRickman/embed/5gfWy72Vr) by Joe, Jordan
