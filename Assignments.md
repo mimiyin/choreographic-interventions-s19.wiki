@@ -4,6 +4,8 @@
    * [Caspian](https://editor.p5js.org/racello/sketches/bX_kIw40F) by Ning and Morgan
    * [Nightmare](https://editor.p5js.org/js6450/present/N5mjq_Uz7) by Jordan and Jiwon
    * [Loud Sail](https://editor.p5js.org/arc2211/embed/gqvHVQEsB) by Kennedy and Allie
+   * [Trails](https://editor.p5js.org/CecleyHill/embed/WfiCDxeKA) by Cecley and Sanjana
+
 
 
 ## Week 2: Random Pathways
