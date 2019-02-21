@@ -3,6 +3,7 @@
    * [Pond with trees](https://editor.p5js.org/nt1475@nyu.edu/embed/uXU5ngL0s), by Hannah and Nun
    * [Caspian](https://editor.p5js.org/racello/sketches/bX_kIw40F) by Ning and Morgan
    * [Nightmare](https://editor.p5js.org/js6450/present/N5mjq_Uz7) by Jordan and Jiwon
+   * [Loud Sail](https://editor.p5js.org/arc2211/embed/gqvHVQEsB) by Kennedy and Allie
 
 
 ## Week 2: Random Pathways
