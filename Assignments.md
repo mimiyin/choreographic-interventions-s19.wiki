@@ -6,6 +6,7 @@
    * [Loud Sail](https://editor.p5js.org/arc2211/embed/gqvHVQEsB) by Kennedy and Allie
    * [Trails](https://editor.p5js.org/CecleyHill/embed/WfiCDxeKA) by Cecley and Sanjana
    * [Stains](https://editor.p5js.org/msyves/full/0hz-pELTn) by Yuguang and Yves
+   * [Hill](https://editor.p5js.org/ml6458@nyu.edu/sketches/GC_UADUT6) by Mingna and Jingyi
 
 
 
