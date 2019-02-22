@@ -5,6 +5,7 @@
    * [Nightmare](https://editor.p5js.org/js6450/present/N5mjq_Uz7) by Jordan and Jiwon
    * [Loud Sail](https://editor.p5js.org/arc2211/embed/gqvHVQEsB) by Kennedy and Allie
    * [Trails](https://editor.p5js.org/CecleyHill/embed/WfiCDxeKA) by Cecley and Sanjana
+   * [Stains](https://editor.p5js.org/msyves/full/0hz-pELTn) by Yuguang and Yves
 
 
 
