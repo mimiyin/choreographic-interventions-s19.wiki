@@ -1,4 +1,4 @@
-Delicode NI Mate allows you to get Skeleton data from the Kinect directly from your Mac. It is also available for Windows and Linux.
+Delicode NI Mate allows you to get Skeleton data from the Kinect directly from your Mac. It is also available for Windows.
 
 1. Download and install [Delicode NI Mate](https://ni-mate.com/download/)
 2. Plug in your Kinect and [configure NI Mate to recognize it](https://forum.ni-mate.com/t/documentation-user-interface/278)
