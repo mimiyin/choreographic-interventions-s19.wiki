@@ -1,6 +1,6 @@
 ## Week 4: The Joint Dance
-   * [Please upload project code here](https://drive.google.com/drive/folders/1K9PzgRpF_8LOja82zmM4KGsyrltfecZD?
-usp=sharing)
+   * [Upload project code here](https://drive.google.com/drive/folders/1K9PzgRpF_8LOja82zmM4KGsyrltfecZD?usp=sharing)
+
    * Let me know what your set-up is going to be: Sound? Wall projection? Floor projection? Other?
    * Names: Project set-up.
 
