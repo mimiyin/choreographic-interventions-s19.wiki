@@ -2,7 +2,7 @@
 [Upload project code here](https://drive.google.com/drive/folders/1K9PzgRpF_8LOja82zmM4KGsyrltfecZD?usp=sharing)
 And let me know what your set-up is going to be: Sound? Wall projection? Floor projection? Other?
 
-   * Names: Project set-up.
+   * Jordan, Hannah, Rachel, Katie: Sound. No projection. Kinect in front of stage.
    * Names: Project set-up.
    * Names: Project set-up.
    * Names: Project set-up.
