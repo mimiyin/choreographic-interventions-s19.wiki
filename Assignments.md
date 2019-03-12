@@ -1,3 +1,6 @@
+## Week 5: The Mirror Dance
+[Upload your screen capture here](https://drive.google.com/drive/folders/1wB8bkjVXp1jtARURPohwUYl3Unq2Q1UT?usp=sharing)
+ 
 ## Week 4: The Joint Dance
 [Upload project code here](https://drive.google.com/drive/folders/1K9PzgRpF_8LOja82zmM4KGsyrltfecZD?usp=sharing)
 And let me know what your set-up is going to be: Sound? Wall projection? Floor projection? Other?
