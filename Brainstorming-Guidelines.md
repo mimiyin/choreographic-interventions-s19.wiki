@@ -1,4 +1,4 @@
-Brainstorm for 1 hour. Completely fill up a single 8.5x11 sheet of paper. Don't be organized about it. Allow your mind to wander. Cover as much territory as possible. The goal is to be expansive. 
+Brainstorm for 30 minutes. Completely fill up at least 1 8.5x11 sheet of paper. Don't be organized about it. Allow your mind to wander. Cover as much territory as possible. The goal is to be expansive. 
 
 Time yourself. Split it up if you run into a wall: (5, 10, 15 minutes at a time.)
 
@@ -33,4 +33,4 @@ Time yourself. Split it up if you run into a wall: (5, 10, 15 minutes at a time.
 
 ***
 
-![Example Brainstorm](https://lh3.googleusercontent.com/LcOYoNNqE0ZbjILz1xRRjjSgRoieGElH6jgbV7aaldml-GWlUiE_rYlk3NN98DajUjO0YUeBA9BQQ-7rroNzJVMcBah_bT_sRxUFswYCefPVTeobpywyQdkDus_ACGWy_mTCn38Zqg)
+![Example Brainstorm: Represents 5-10 minutes of brainstorming.](https://lh3.googleusercontent.com/LcOYoNNqE0ZbjILz1xRRjjSgRoieGElH6jgbV7aaldml-GWlUiE_rYlk3NN98DajUjO0YUeBA9BQQ-7rroNzJVMcBah_bT_sRxUFswYCefPVTeobpywyQdkDus_ACGWy_mTCn38Zqg)
