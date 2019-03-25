@@ -33,4 +33,6 @@ Time yourself. Split it up if you run into a wall: (5, 10, 15 minutes at a time.
 
 ***
 
+Example Brainstorm: Represents 5-10 minutes of brainstorming.
+
 ![Example Brainstorm: Represents 5-10 minutes of brainstorming.](https://lh3.googleusercontent.com/LcOYoNNqE0ZbjILz1xRRjjSgRoieGElH6jgbV7aaldml-GWlUiE_rYlk3NN98DajUjO0YUeBA9BQQ-7rroNzJVMcBah_bT_sRxUFswYCefPVTeobpywyQdkDus_ACGWy_mTCn38Zqg)
