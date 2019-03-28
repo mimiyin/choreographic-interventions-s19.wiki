@@ -1,9 +1,9 @@
 ## Week 6: Dynamic Spaces
-   * [Link to Fullscreen Sketch](Link here) | Names
-   * [Link to Fullscreen Sketch](Link here) | Names
-   * [Link to Fullscreen Sketch](Link here) | Names
-   * [Link to Fullscreen Sketch](Link here) | Names
-   * [Link to Fullscreen Sketch](Link here) | Names
+   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
+   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
+   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
+   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
+   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
 
 ## Week 5: The Mirror Dance
 [Upload your screen capture here](https://drive.google.com/drive/folders/1wB8bkjVXp1jtARURPohwUYl3Unq2Q1UT?usp=sharing)
