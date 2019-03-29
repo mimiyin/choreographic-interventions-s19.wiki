@@ -1,5 +1,5 @@
 ## Week 6: Dynamic Spaces
-   * https://editor.p5js.org/hannahtardie/full/V7eBZZr_e | [Link to Paper Sketches](Link here) | Ning,Gauri,Hannah,Jingyi 
+   * https://editor.p5js.org/hannahtardie/full/V7eBZZr_e | [Link to Paper Sketches](Link here) | Ning, Gauri, Hannah, and Jingyi 
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
