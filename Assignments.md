@@ -1,6 +1,6 @@
 ## Week 6: Dynamic Spaces
    * https://editor.p5js.org/hannahtardie/full/V7eBZZr_e  | Ning, Gauri, Hannah, and Jingyi 
-   * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
+   * [Corners](https://editor.p5js.org/viztopia/present/A_-UfRLqL) | Allie, Amanda, Jiwon, Yuguang
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
    * [Link to Fullscreen Sketch](Link here) | [Link to Paper Sketches](Link here) | Names 
