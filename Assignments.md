@@ -13,6 +13,7 @@ Sign-up for a time to work. Post a link to your sketch. Tell me if you need a PC
 
 ## Week 8: Interactive Spaces
    * [Allie Costa](https://editor.p5js.org/arc2211/sketches/fXAysCl4g)
+   * [Amanda Klepper](https://editor.p5js.org/amandaklepper/sketches/pdH2QHf27)
    * [Name](Link)
 
 ## Week 7: Dynamic Spaces
