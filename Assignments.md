@@ -1,6 +1,10 @@
+## Week 7: Interactive Spaces
+   * [Allie Costa](https://editor.p5js.org/arc2211/sketches/fXAysCl4g)
+   * [Name](Link)
+
 ## Week 6: Dynamic Spaces
 If you completed the assignment in Processing, upload your sketch here: [Folder](https://drive.google.com/drive/folders/1sDcFpqCOp3EzRYYd8b9kUhFRdvzK8b3l?usp=sharing)
-   * https://editor.p5js.org/monicawen/full/31CLuCQpA  | https://drive.google.com/file/d/1hvheZBy_SNzUS6iichwrH7aXuPBGFa-r/view?usp=sharing | Ning, Gauri, Hannah, and Jingyi 
+   * [Sketch](https://editor.p5js.org/monicawen/full/31CLuCQpA)  | [Drawings](https://drive.google.com/file/d/1hvheZBy_SNzUS6iichwrH7aXuPBGFa-r/view?usp=sharing) | Ning, Gauri, Hannah, and Jingyi 
    * [Corners](https://editor.p5js.org/viztopia/present/A_-UfRLqL) | Allie, Amanda, Jiwon, Yuguang
    * https://editor.p5js.org/msyves/full/N7GiA1LuO | Yves, Katie, Cecley, Joe 
    * [Tension Space](https://editor.p5js.org/JordanRickman/embed/TXJB5NKaK) | [Link to Paper Sketches](Link here) | Morgen, Kennedy, Non, Jordan
