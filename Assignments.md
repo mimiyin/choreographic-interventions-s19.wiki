@@ -1,6 +1,7 @@
 ## Week 9: Final Project Development - Collect Source Material
    * Sign-up for a time to work
-   * Do you need a PC and/or Kinect(s) to work? Specify number of Kinects.
+   * Do you need a PC and/or Kinect(s) to work? 
+   * Specify number of Kinects.
    * 1:15-2:15
       * Team 1 [Link to sketch]() | Need PC? Need Kinect(s)?
       * Team 2 [Link to sketch]() | Need PC? Need Kinect(s)?
