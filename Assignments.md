@@ -8,7 +8,7 @@ Sign-up for a time to work. Post a link to your sketch. Tell me if you need a PC
       * Jiwon Joe Kennedy Cecley [Link to sketch]() | Need PC? Need Kinect
       * Team 3 [Link to sketch]() | Need PC? Need Kinect(s)?
    * **5:15-6:15**
-      * Team 1 [Link to sketch]() | Need PC? Need Kinect(s)?
+      * Amanda, Katie, Jingyi, Louise [Link to sketch]() | Need PC? Need Kinect(s)?
       * Team 2 [Link to sketch]() | Need PC? Need Kinect(s)?
 
 ## Week 8: Interactive Spaces
