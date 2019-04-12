@@ -9,7 +9,7 @@ Sign-up for a time to work. Post a link to your sketch. Tell me if you need a PC
       * Nun Morgen Sanjana Jordan [Link to sketch]() | Need Kinect for joints, Kinect for position tracking, sound, wall projection
    * **5:15-6:15**
       * Amanda, Katie, Jingyi, Louise [Link to sketch]() | Need PC, Kinect for skeleton tracking, Need Kinects in ceiling, need wall projection (but not for tomorrow).
-      * Team 2 [Link to sketch]() | Need PC? Need Kinect(s)?
+      * Yves, Hannah, Adam, Gauri [Link to sketch]() |
 
 ## Week 8: Interactive Spaces
    * [Allie Costa](https://editor.p5js.org/arc2211/sketches/fXAysCl4g)
