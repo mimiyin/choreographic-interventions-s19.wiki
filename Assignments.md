@@ -1,6 +1,6 @@
 ## Week 12: Thursday Sign-up
    * 5PM: Mingna & Yuguang
-   * 6PM: Mingna & Yuguang
+   * 6PM: 
    * 7PM: Morgen Sanjana Jordan Nun
    * 8PM: Names
    * 9PM: Names
