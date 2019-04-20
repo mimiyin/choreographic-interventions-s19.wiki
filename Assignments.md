@@ -1,6 +1,6 @@
 ## Week 12: Thursday Sign-up
-   * 5PM: Names
-   * 6PM: Names
+   * 5PM: Mingna & Yuguang
+   * 6PM: Mingna & Yuguang
    * 7PM: Names
    * 8PM: Names
    * 9PM: Names
