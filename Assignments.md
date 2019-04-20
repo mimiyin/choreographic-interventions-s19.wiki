@@ -8,6 +8,12 @@
    * 7PM
       * Group 1
       * Group 2
+   * 8PM
+      * Group 1
+      * Group 2
+   * 9PM
+      * Group 1
+      * Group 2
 
 ## Week 11: Final Project Development - Critique
 Sign-up for a time to work. Post a link to your sketch. Tell me if you need a PC and/or Kinect(s) to work? Specify number of Kinects.
