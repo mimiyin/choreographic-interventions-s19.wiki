@@ -3,7 +3,7 @@
    * 6PM: Hannah Yves Gauri Adam
    * 7PM: Morgen Sanjana Jordan Nun
    * 8PM: Names
-   * 9PM: Names
+   * 9PM: Jiwon Joe Kennedy Cecley
 
 ## Week 11: Final Project Development - Critique
 Sign-up for a time to work. Post a link to your sketch. Tell me if you need a PC and/or Kinect(s) to work? Specify number of Kinects.
