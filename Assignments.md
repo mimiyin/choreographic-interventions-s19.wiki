@@ -1,7 +1,7 @@
 ## Week 12: Thursday Sign-up
    * 5PM: Mingna & Yuguang
    * 6PM: Hannah Yves Gauri Adam
-   * 7PM: Morgen Sanjana Jordan Nun
+   * 7PM: Morgen Sanjana Jordan Nun + Amanda, Katie, Jingyi, Louise (we can only run a quick test here).
    * 8PM: Names
    * 9PM: Jiwon Joe Kennedy Cecley
 
